@@ -16,7 +16,7 @@
 
 - 🚀 Founder: [Vier Labs](https://vierlabs.com/)
 
-- 📫 How to reach me: **work.msohel@gmail.com**
+- 📫 How to reach me: **shaikhsohel9272@gmail.com**
 
 - ⚡ Fun fact: **I break things just to fix them better** 😄
 
